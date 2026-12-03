@@ -1,0 +1,67 @@
+:root {
+  color-scheme: dark;
+  --void: #050809;
+  --teal: #102525;
+  --cyan: #66d9cf;
+  --titanium: #9ea9af;
+  --ice: #f2f5f4;
+  --line: #263536;
+  --mono: "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--void); color: var(--ice); }
+body { margin: 0; font: 16px/1.5 "Segoe UI", system-ui, sans-serif; }
+button, select { font: inherit; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+
+.lab { padding: 0 clamp(16px, 4vw, 72px) 32px; max-width: 1760px; margin-inline: auto; }
+.masthead { min-height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.identity { display: flex; align-items: center; gap: 13px; font-weight: 650; letter-spacing: -.025em; }
+.mark { width: 15px; height: 15px; border: 1px solid var(--cyan); transform: rotate(45deg); position: relative; }
+.mark::after { content: ""; position: absolute; inset: 4px; background: var(--cyan); }
+.masthead-note, .eyebrow, .mode, .specimen {
+  font: 0.8125rem/1.35 var(--mono);
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.masthead-note, .eyebrow { color: var(--titanium); }
+.studies { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--line); border-bottom: 0; }
+.studies a { min-width: 0; display: flex; align-items: center; gap: 12px; padding: 13px 17px; text-decoration: none; color: var(--titanium); border-bottom: 2px solid transparent; font-size: .9rem; }
+.studies a + a { border-left: 1px solid var(--line); }
+.studies a span { color: var(--cyan); font: .8125rem var(--mono); }
+.studies a:hover, .studies a[aria-current] { background: var(--teal); color: var(--ice); }
+.studies a[aria-current] { border-bottom-color: var(--cyan); }
+
+.stage { position: relative; height: clamp(430px, 68svh, 820px); border: 1px solid var(--line); isolation: isolate; overflow: hidden; background: #071011; }
+.viewport, .poster { position: absolute; inset: 0; }
+.viewport { touch-action: pan-y; }
+.poster { background-image: var(--poster); background-position: center; background-size: cover; }
+.stage-type { position: absolute; top: 0; left: 0; padding: clamp(18px, 2.8vw, 44px); pointer-events: none; }
+.stage-type .eyebrow { color: var(--cyan); }
+h1 { margin: 8px 0 0; max-width: 9ch; font-size: clamp(2.6rem, 5.2vw, 5.9rem); line-height: .93; font-weight: 600; letter-spacing: -.075em; text-shadow: 0 2px 16px var(--void); }
+.stage-foot { position: absolute; inset: auto 0 0; display: flex; justify-content: space-between; align-items: end; gap: 8px; padding: 16px clamp(12px, 2.7vw, 42px); pointer-events: none; }
+.specimen, .mode { background: var(--void); color: var(--titanium); padding: 5px 8px; }
+.mode i { display: inline-block; width: 6px; height: 6px; margin-right: 8px; vertical-align: 2px; background: currentColor; border-radius: 50%; }
+.mode[data-mode="Live WebGL"] { color: var(--cyan); }
+.console { display: flex; justify-content: space-between; align-items: start; gap: 24px; padding: 22px 0; }
+.notes p { max-width: 53ch; margin: 0 0 10px; color: var(--ice); }
+.controls { display: flex; flex-wrap: wrap; align-items: end; gap: 8px; }
+.controls label { display: grid; gap: 4px; font-size: .875rem; color: var(--titanium); }
+.controls button, .controls select { min-height: 42px; border: 1px solid var(--line); border-radius: 0; background: #0d1718; color: var(--ice); padding: 0 12px; font-size: .875rem; }
+.controls button:enabled { cursor: pointer; }
+.controls button:hover:enabled, .controls select:hover:enabled { border-color: var(--cyan); }
+.controls :disabled { opacity: .5; }
+@media (max-width: 950px) { .console { flex-direction: column; gap: 14px; } }
+@media (max-width: 700px) {
+  .masthead { min-height: 58px; }
+  .masthead-note { display: none; }
+  .studies a { display: grid; gap: 4px; padding: 8px; font-size: .875rem; line-height: 1.2; overflow-wrap: anywhere; }
+  .stage { height: clamp(360px, 56svh, 530px); }
+  .poster { background-image: var(--poster-mobile); }
+  .stage-foot { padding: 9px 5px; }
+  .mode, .specimen { letter-spacing: 0; }
+  h1 { font-size: clamp(2.35rem, 10vw, 3.6rem); }
+}
+
