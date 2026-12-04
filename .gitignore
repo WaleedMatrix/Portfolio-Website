@@ -1,5 +1,62 @@
+# Dependencies and package-manager caches
 node_modules/
+.npm/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+
+# Framework, build, and test output
 .next/
+out/
+dist/
+build/
+coverage/
+.turbo/
+.vercel/
 next-env.d.ts
 *.tsbuildinfo
+playwright-report/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+test-results/
+.playwright/
+ms-playwright/
+.browser-cache/
+.cache/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+.envrc
+*.local
+.npmrc
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+credentials.json
+.aws/
+.agents/
+.codex/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+tmp/
+temp/
+.tmp/
+.temp/
+.DS_Store
+Thumbs.db
+Desktop.ini
 

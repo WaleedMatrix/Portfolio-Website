@@ -1,6 +1,25 @@
 # Intelligence in Motion
 
-A local graphics R&D sandbox for three procedural WebGL studies.
+**Intelligence in Motion** explores how computational forms can express intelligence through motion. The graphics direction pairs a dark, cinematic atmosphere with cyan detail, titanium surfaces, and precise typography. The long-term project is a personal AI engineering portfolio.
+
+## Development status
+
+Task 001 is complete as the **v0.1.0 graphics R&D baseline**. It contains three independently accessible WebGL studies on particle systems, parametric sculpture, and procedural terrain. This milestone establishes rendering, motion controls, responsive fallbacks, and a reproducible benchmark. Artistic refinement is pending for this milestone.
+
+The original desktop production run averaged 59.8–60.0 FPS on the Balanced tier in short samples on a Dell XPS 13 9370 with Intel UHD Graphics 620. Mobile captures used browser emulation on that machine. [Benchmark method, results, and screenshots](docs/research/performance-benchmarks.md)
+
+## Technology stack
+
+| Layer | Version |
+| --- | --- |
+| Framework | Next.js 16.5.0 |
+| UI | React and React DOM 19.3.1 |
+| Language | TypeScript 6.0.3 |
+| Rendering | Three.js 0.187.0 and React Three Fiber 9.8.2 |
+| Shaders | WebGL 2 with GLSL ES 3.00 |
+| Browser validation | Playwright 1.65.2 |
+
+The npm lockfile pins the dependency graph. [Change history](CHANGELOG.md) · [Stack evaluation](docs/research/graphics-experiments.md)
 
 ## Run locally
 
