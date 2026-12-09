@@ -6,7 +6,7 @@ body { background:#050809; }
 .site-header,.site-foot { padding-inline:var(--folio-gutter); display:flex; align-items:center; justify-content:space-between; gap:24px; }
 .site-header { min-height:76px; background:#050809; position:relative; z-index:3; border-bottom:1px solid #203031; }
 .wordmark { display:inline-flex; align-items:center; gap:11px; font-weight:650; letter-spacing:-.035em; }
-.mw-mark { color:var(--cyan); font:italic 700 29px/.95 Georgia,serif; letter-spacing:-.15em; padding-right:5px; }
+.mw-mark { display:block;width:30px;height:23px;background:var(--cyan);clip-path:polygon(0 0,17% 0,21% 62%,46% 0,60% 0,63% 62%,88% 0,100% 0,64% 100%,51% 100%,46% 42%,22% 100%,9% 100%); }
 .site-header a,.site-foot a,.folio-button,.text-link { text-decoration:none; }
 .site-header nav { display:flex; gap:clamp(15px,3vw,54px); align-items:center; }
 .site-header nav a { padding-block:13px; font-size:15px; }
@@ -52,13 +52,13 @@ body { background:#050809; }
 @media (min-width:900px) and (prefers-reduced-motion:no-preference) {
  @supports (animation-timeline:view()) {
    .work-record { animation:record-arrival linear both;animation-timeline:view();animation-range:entry 0% entry 80%; }
-   @keyframes record-arrival { from { transform:translateY(45px);opacity:.55; } to { transform:none;opacity:1; } }
+   @keyframes record-arrival { from { transform:translateY(45px);opacity:.90; } to { transform:none;opacity:1; } }
  }
 }
 @media (prefers-reduced-motion:no-preference) {
  html {scroll-behavior:smooth;}
- .portfolio-home,.resume-sheet { animation:enter-scene .55s ease-out both; }
- @keyframes enter-scene {from {opacity:.4;}to {opacity:1;}}
+ .route-transition {animation:enter-scene .38s ease-out;}
+ @keyframes enter-scene {from {opacity:.78;transform:translateY(5px);}to {opacity:1;transform:none;}}
 }
 @media (max-width:760px) {
  .site-header {min-height:64px;gap:12px;}

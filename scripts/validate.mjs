@@ -4,7 +4,7 @@ import { chromium, devices } from "playwright";
 
 const base = process.env.LAB_URL ?? "http://127.0.0.1:3000";
 const channel = process.env.LAB_BROWSER ?? "msedge";
-const snapshots = "docs/research/screenshots";
+const snapshots = "docs/release/graphics";
 const routes = ["particle-intelligence", "computational-sculpture", "digital-terrain"];
 const flags = process.env.LAB_SOFTWARE === "1" ? ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] : [];
 const browser = await chromium.launch({ channel, headless: true, args: flags });
@@ -62,7 +62,7 @@ try {
   const desktop = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 });
   const page = monitor(await desktop.newPage());
   assert.equal((await page.goto(base)).status(), 200);
-  assert(page.url().endsWith(routes[0]));
+  await open(page, routes[0]);
   await mode(page, "Live WebGL");
   const environment = await page.locator("canvas").evaluate((canvas) => {
     const gl = canvas.getContext("webgl2");
@@ -113,10 +113,10 @@ try {
   await mode(page, "Live WebGL");
   await page.waitForTimeout(450);
   assert((await frames()) > hiddenFrames);
-  await page.getByRole("navigation").getByText("Computational Sculpture").click();
+  await page.getByRole("navigation", { name: "Graphics experiments" }).getByText("Computational Sculpture").click();
   await page.getByRole("heading", { name: "Computational Sculpture" }).waitFor();
   await mode(page, "Live WebGL");
-  checks.push("Direct URLs, root redirect, lab links, quality and density controls, disperse control, pause/resume, simulated visibility change");
+  checks.push("Portfolio root, direct experiment URLs, lab links, quality and density controls, disperse control, pause/resume, simulated visibility change");
 
   const mobile = await browser.newContext({ ...devices["Pixel 7"], viewport: { width: 390, height: 844 } });
   const touch = monitor(await mobile.newPage());
@@ -185,7 +185,7 @@ try {
   }
   assert.deepEqual(errors, []);
   console.log("All browser checks passed");
-  await writeFile("docs/research/browser-results.json", JSON.stringify({
+  await writeFile(snapshots + "/browser-results.json", JSON.stringify({
     browser: browser.version(), environment, results, checks, errors, warnings: [...new Set(warnings)],
   }, null, 2) + "\n");
 } finally {

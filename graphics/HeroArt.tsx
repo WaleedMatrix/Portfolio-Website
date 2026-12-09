@@ -81,7 +81,7 @@ export default function HeroArt() {
       setMode("still");
       sync();
     }
-    const observer = new IntersectionObserver(([entry]) => { intersecting = entry.isIntersecting; sync(); });
+    const observer = new IntersectionObserver(([entry]) => { intersecting = entry.isIntersecting && entry.intersectionRatio >= 0.05; sync(); }, { threshold: [0, 0.05] });
     observer.observe(viewport);
     const resize = new ResizeObserver(() => renderer?.draw(time, x, y));
     resize.observe(surface);

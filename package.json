@@ -1,6 +1,6 @@
 {
-  "name": "intelligence-in-motion-lab",
-  "version": "0.1.0",
+  "name": "intelligence-in-motion",
+  "version": "1.0.0-rc.1",
   "private": true,
   "engines": {
     "node": ">=22"
@@ -11,7 +11,8 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "next typegen && tsc --noEmit",
-    "validate:browser": "node scripts/validate.mjs"
+    "validate:browser": "node scripts/validate.mjs",
+    "validate:portfolio": "node scripts/validate-portfolio.mjs"
   },
   "dependencies": {
     "@react-three/fiber": "9.8.2",
@@ -28,6 +29,8 @@
     "eslint": "9.39.5",
     "eslint-config-next": "16.5.0",
     "playwright": "1.65.2",
-    "typescript": "6.0.3"
+    "typescript": "6.0.3",
+    "axe-core": "4.14.1",
+    "sharp": "0.35.6"
   }
 }

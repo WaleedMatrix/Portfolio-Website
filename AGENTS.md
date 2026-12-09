@@ -16,9 +16,10 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 <!-- END:nextjs-agent-upgrade -->
 
-## Graphics lab
+## Portfolio and graphics lab
 
-- Keep work scoped to the three standalone experiments and their research artifacts.
+- Keep project claims tied to public source evidence. Preserve the standalone graphics studies alongside portfolio routes and interactive AI experiments.
 - Keep shader animation time-based and suspend continuous rendering for hidden, paused and reduced-motion states.
 - Preserve WebGL 2 detection, responsive still fallback, quality controls and GPU cleanup when changing scene code.
 - Run lint, type checks and a production build after source changes. Use the browser validation script for rendering changes and document hardware, viewport, tier and measurement method alongside benchmarks.
+- Use `validate:portfolio` for navigation, accessibility, interactive AI behavior, responsive screenshots and hero performance checks.
