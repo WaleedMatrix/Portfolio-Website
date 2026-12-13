@@ -1,0 +1,497 @@
+{
+  "browser": "158.0.4370.61",
+  "routes": [
+    {
+      "profile": "desktop",
+      "route": "/",
+      "heading": "Intelligencein Motion.",
+      "title": "Muhammad Waleed — Intelligence in Motion",
+      "width": 1440
+    },
+    {
+      "profile": "desktop",
+      "route": "/work/fleetmind",
+      "heading": "FleetMind",
+      "title": "FleetMind · Muhammad Waleed",
+      "width": 1440
+    },
+    {
+      "profile": "desktop",
+      "route": "/work/bankintel-ai",
+      "heading": "BankIntel AI",
+      "title": "BankIntel AI · Muhammad Waleed",
+      "width": 1440
+    },
+    {
+      "profile": "desktop",
+      "route": "/lab",
+      "heading": "AI lab.",
+      "title": "AI lab · Muhammad Waleed",
+      "width": 1440
+    },
+    {
+      "profile": "desktop",
+      "route": "/resume",
+      "heading": "Muhammad Waleed.",
+      "title": "Résumé · Muhammad Waleed",
+      "width": 1440
+    },
+    {
+      "profile": "desktop",
+      "route": "/experiments/particle-intelligence",
+      "heading": "Particle Intelligence",
+      "title": "Particle Intelligence · Muhammad Waleed",
+      "width": 1440
+    },
+    {
+      "profile": "desktop",
+      "route": "/experiments/computational-sculpture",
+      "heading": "Computational Sculpture",
+      "title": "Computational Sculpture · Muhammad Waleed",
+      "width": 1440
+    },
+    {
+      "profile": "desktop",
+      "route": "/experiments/digital-terrain",
+      "heading": "Digital Terrain",
+      "title": "Digital Terrain · Muhammad Waleed",
+      "width": 1440
+    },
+    {
+      "profile": "tablet",
+      "route": "/",
+      "heading": "Intelligencein Motion.",
+      "title": "Muhammad Waleed — Intelligence in Motion",
+      "width": 820
+    },
+    {
+      "profile": "tablet",
+      "route": "/work/fleetmind",
+      "heading": "FleetMind",
+      "title": "FleetMind · Muhammad Waleed",
+      "width": 820
+    },
+    {
+      "profile": "tablet",
+      "route": "/work/bankintel-ai",
+      "heading": "BankIntel AI",
+      "title": "BankIntel AI · Muhammad Waleed",
+      "width": 820
+    },
+    {
+      "profile": "tablet",
+      "route": "/lab",
+      "heading": "AI lab.",
+      "title": "AI lab · Muhammad Waleed",
+      "width": 820
+    },
+    {
+      "profile": "tablet",
+      "route": "/resume",
+      "heading": "Muhammad Waleed.",
+      "title": "Résumé · Muhammad Waleed",
+      "width": 820
+    },
+    {
+      "profile": "tablet",
+      "route": "/experiments/particle-intelligence",
+      "heading": "Particle Intelligence",
+      "title": "Particle Intelligence · Muhammad Waleed",
+      "width": 820
+    },
+    {
+      "profile": "tablet",
+      "route": "/experiments/computational-sculpture",
+      "heading": "Computational Sculpture",
+      "title": "Computational Sculpture · Muhammad Waleed",
+      "width": 820
+    },
+    {
+      "profile": "tablet",
+      "route": "/experiments/digital-terrain",
+      "heading": "Digital Terrain",
+      "title": "Digital Terrain · Muhammad Waleed",
+      "width": 820
+    },
+    {
+      "profile": "mobile",
+      "route": "/",
+      "heading": "Intelligencein Motion.",
+      "title": "Muhammad Waleed — Intelligence in Motion",
+      "width": 390
+    },
+    {
+      "profile": "mobile",
+      "route": "/work/fleetmind",
+      "heading": "FleetMind",
+      "title": "FleetMind · Muhammad Waleed",
+      "width": 390
+    },
+    {
+      "profile": "mobile",
+      "route": "/work/bankintel-ai",
+      "heading": "BankIntel AI",
+      "title": "BankIntel AI · Muhammad Waleed",
+      "width": 390
+    },
+    {
+      "profile": "mobile",
+      "route": "/lab",
+      "heading": "AI lab.",
+      "title": "AI lab · Muhammad Waleed",
+      "width": 390
+    },
+    {
+      "profile": "mobile",
+      "route": "/resume",
+      "heading": "Muhammad Waleed.",
+      "title": "Résumé · Muhammad Waleed",
+      "width": 390
+    },
+    {
+      "profile": "mobile",
+      "route": "/experiments/particle-intelligence",
+      "heading": "Particle Intelligence",
+      "title": "Particle Intelligence · Muhammad Waleed",
+      "width": 390
+    },
+    {
+      "profile": "mobile",
+      "route": "/experiments/computational-sculpture",
+      "heading": "Computational Sculpture",
+      "title": "Computational Sculpture · Muhammad Waleed",
+      "width": 390
+    },
+    {
+      "profile": "mobile",
+      "route": "/experiments/digital-terrain",
+      "heading": "Digital Terrain",
+      "title": "Digital Terrain · Muhammad Waleed",
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "/",
+      "status": 200
+    },
+    {
+      "href": "/#about",
+      "status": 200
+    },
+    {
+      "href": "/#contact",
+      "status": 200
+    },
+    {
+      "href": "/#work",
+      "status": 200
+    },
+    {
+      "href": "/?benchmark#content-start",
+      "status": 200
+    },
+    {
+      "href": "/?benchmark#work",
+      "status": 200
+    },
+    {
+      "href": "/cases/bankintel-ai.webp",
+      "status": 200
+    },
+    {
+      "href": "/cases/fleetmind.webp",
+      "status": 200
+    },
+    {
+      "href": "/experiments/computational-sculpture",
+      "status": 200
+    },
+    {
+      "href": "/experiments/computational-sculpture?benchmark#content-start",
+      "status": 200
+    },
+    {
+      "href": "/experiments/digital-terrain",
+      "status": 200
+    },
+    {
+      "href": "/experiments/digital-terrain?benchmark#content-start",
+      "status": 200
+    },
+    {
+      "href": "/experiments/particle-intelligence",
+      "status": 200
+    },
+    {
+      "href": "/experiments/particle-intelligence?benchmark#content-start",
+      "status": 200
+    },
+    {
+      "href": "/lab",
+      "status": 200
+    },
+    {
+      "href": "/lab#content-start",
+      "status": 200
+    },
+    {
+      "href": "/resume",
+      "status": 200
+    },
+    {
+      "href": "/resume#content-start",
+      "status": 200
+    },
+    {
+      "href": "/work/bankintel-ai",
+      "status": 200
+    },
+    {
+      "href": "/work/bankintel-ai#content-start",
+      "status": 200
+    },
+    {
+      "href": "/work/fleetmind",
+      "status": 200
+    },
+    {
+      "href": "/work/fleetmind#content-start",
+      "status": 200
+    },
+    {
+      "href": "https://github.com/WaleedMatrix",
+      "status": 200,
+      "final": "https://github.com/WaleedMatrix"
+    },
+    {
+      "href": "https://github.com/WaleedMatrix/BankIntel-AI",
+      "status": 200,
+      "final": "https://github.com/WaleedMatrix/BankIntel-AI"
+    },
+    {
+      "href": "https://github.com/WaleedMatrix/BankIntel-AI/blob/bd9ff3a85b8437aef733618f61404410be65c850/reports/full-stack-integration-validation.md",
+      "status": 200,
+      "final": "https://github.com/WaleedMatrix/BankIntel-AI/blob/bd9ff3a85b8437aef733618f61404410be65c850/reports/full-stack-integration-validation.md"
+    },
+    {
+      "href": "https://github.com/WaleedMatrix/FleetMind",
+      "status": 200,
+      "final": "https://github.com/WaleedMatrix/FleetMind"
+    },
+    {
+      "href": "https://github.com/WaleedMatrix/FleetMind/blob/61a5050969fb85a735be78b90f986d90a51b40ff/reports/final_test_metrics.json",
+      "status": 200,
+      "final": "https://github.com/WaleedMatrix/FleetMind/blob/61a5050969fb85a735be78b90f986d90a51b40ff/reports/final_test_metrics.json"
+    },
+    {
+      "href": "https://github.com/WaleedMatrix/Portfolio-Website/issues/new",
+      "status": 200,
+      "final": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2FWaleedMatrix%2FPortfolio-Website%2Fissues%2Fnew"
+    }
+  ],
+  "audits": [
+    {
+      "profile": "desktop",
+      "route": "/",
+      "violations": []
+    },
+    {
+      "profile": "desktop",
+      "route": "/work/fleetmind",
+      "violations": []
+    },
+    {
+      "profile": "desktop",
+      "route": "/work/bankintel-ai",
+      "violations": []
+    },
+    {
+      "profile": "desktop",
+      "route": "/lab",
+      "violations": []
+    },
+    {
+      "profile": "desktop",
+      "route": "/resume",
+      "violations": []
+    },
+    {
+      "profile": "desktop",
+      "route": "/experiments/particle-intelligence",
+      "violations": []
+    },
+    {
+      "profile": "desktop",
+      "route": "/experiments/computational-sculpture",
+      "violations": []
+    },
+    {
+      "profile": "desktop",
+      "route": "/experiments/digital-terrain",
+      "violations": []
+    },
+    {
+      "profile": "mobile",
+      "route": "/",
+      "violations": []
+    },
+    {
+      "profile": "mobile",
+      "route": "/work/fleetmind",
+      "violations": []
+    },
+    {
+      "profile": "mobile",
+      "route": "/work/bankintel-ai",
+      "violations": []
+    },
+    {
+      "profile": "mobile",
+      "route": "/lab",
+      "violations": []
+    },
+    {
+      "profile": "mobile",
+      "route": "/resume",
+      "violations": []
+    },
+    {
+      "profile": "mobile",
+      "route": "/experiments/particle-intelligence",
+      "violations": []
+    },
+    {
+      "profile": "mobile",
+      "route": "/experiments/computational-sculpture",
+      "violations": []
+    },
+    {
+      "profile": "mobile",
+      "route": "/experiments/digital-terrain",
+      "violations": []
+    }
+  ],
+  "performance": [
+    {
+      "scene": "Filament",
+      "profile": "desktop",
+      "tier": "DPR cap 1.35",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "backingStore": [
+        1123,
+        811
+      ],
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 620 (0x00005917) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 305,
+      "fps": 60,
+      "p95Ms": 17.4
+    },
+    {
+      "scene": "particle-intelligence",
+      "profile": "desktop",
+      "tier": "balanced",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "backingStore": [
+        1322,
+        610
+      ],
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 620 (0x00005917) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 303,
+      "fps": 60,
+      "p95Ms": 18.6
+    },
+    {
+      "scene": "computational-sculpture",
+      "profile": "desktop",
+      "tier": "balanced",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "backingStore": [
+        1322,
+        610
+      ],
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 620 (0x00005917) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 302,
+      "fps": 59.8,
+      "p95Ms": 19.3
+    },
+    {
+      "scene": "digital-terrain",
+      "profile": "desktop",
+      "tier": "balanced",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "backingStore": [
+        1322,
+        610
+      ],
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 620 (0x00005917) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 298,
+      "fps": 59,
+      "p95Ms": 19
+    },
+    {
+      "scene": "Filament",
+      "profile": "tablet",
+      "tier": "DPR cap 1.35",
+      "viewport": {
+        "width": 820,
+        "height": 1180
+      },
+      "backingStore": [
+        1107,
+        799
+      ],
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 620 (0x00005917) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 304,
+      "fps": 60,
+      "p95Ms": 17.3
+    },
+    {
+      "scene": "Filament",
+      "profile": "mobile",
+      "tier": "DPR cap 1.35",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "backingStore": [
+        663,
+        479
+      ],
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 620 (0x00005917) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "frames": 303,
+      "fps": 60,
+      "p95Ms": 17.1
+    }
+  ],
+  "checks": [
+    "Keyboard skip link and main focus",
+    "Hero pause/resume and offscreen suspension",
+    "Navigation to both case studies and lab",
+    "Keyboard sensor input and all three classifications",
+    "Retrieval output, abstention, empty query and source corpus",
+    "Résumé print action and print stylesheet",
+    "Reduced motion on homepage and all graphics experiments",
+    "WebGL-disabled hero and three graphics experiment fallbacks",
+    "Canonical URLs, eight sitemap entries and robots sitemap discovery"
+  ],
+  "warnings": [
+    "The resource http://127.0.0.1:3011/_next/static/chunks/2aqqxvf61j2sy.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+    "The resource http://127.0.0.1:3011/_next/static/chunks/0rtv-smclwrf3.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+  ],
+  "errors": [],
+  "passed": true
+}

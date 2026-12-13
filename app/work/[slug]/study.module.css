@@ -1,0 +1,44 @@
+.study {
+  background: #050809;
+  color: #f2f5f4;
+  padding: clamp(6rem, 9vw, 9rem) clamp(1rem, 5vw, 6rem) 3rem;
+}
+.shell { max-width: 84rem; margin-inline: auto; }
+.study a { color: #a6ece6; text-underline-offset: .27em; }
+.study a:focus-visible { outline: 2px solid #66d9cf; outline-offset: 5px; }
+.back, .field, .caption, .figure figcaption, .end {
+  font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+  font-size: .87rem;
+}
+.back { display: inline-flex; min-height: 44px; align-items: center; }
+.hero { margin: 2.4rem 0 2.8rem; }
+.field { color: #66d9cf; letter-spacing: .09em; text-transform: uppercase; }
+.hero h1 {
+  margin: .45rem 0 1.4rem;
+  font: 500 clamp(3.6rem, 10vw, 10rem)/.93 "Segoe UI", system-ui, sans-serif;
+  letter-spacing: -.074em; max-width: none; text-shadow: none;
+}
+.summary { margin: 0; max-width: 36ch; font-size: clamp(1.35rem, 2.6vw, 2.5rem); line-height: 1.22; letter-spacing: -.03em; }
+.figure { margin: 0; }
+.plate { background: #102525; padding: clamp(1rem, 3vw, 3rem); }
+.plate img { display: block; width: min(100%, 67rem); height: auto; margin: auto; box-shadow: 0 12px 32px #05080970; }
+.figure figcaption { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-top: .8rem; color: #acb9bb; }
+.figure figcaption a { flex-shrink: 0; }
+.article { margin-block: clamp(3rem, 7vw, 7rem); }
+.section { display: grid; grid-template-columns: minmax(0, .83fr) minmax(0, 1.17fr); gap: clamp(1rem, 8vw, 8rem); padding: clamp(2rem, 4.5vw, 4.5rem) 0; border-top: 1px solid #304142; }
+.section h2 { font-size: clamp(1.8rem, 3.5vw, 3.4rem); line-height: 1.08; letter-spacing: -.045em; font-weight: 500; margin: 0; }
+.section p { color: #c0cacc; font-size: clamp(1rem, 1.38vw, 1.19rem); line-height: 1.66; max-width: 60ch; }
+.section p:first-child { margin-top: 0; }
+.section .value { font-size: clamp(3.6rem, 7vw, 6.6rem); line-height: 1; margin: .55rem 0; letter-spacing: -.075em; color: #f2f5f4; }
+.section .field { font-size: .8rem; color: #66d9cf; }
+.section .caption { font-size: .87rem; max-width: 34ch; }
+.end { border-block: 1px solid #304142; display: flex; justify-content: space-between; gap: 1.5rem; padding-block: 1.6rem; }
+@media (max-width: 700px) {
+  .study { padding-top: 5.3rem; }
+  .hero { margin: 1.4rem 0 2rem; }
+  .section { grid-template-columns: 1fr; gap: 1.55rem; }
+  .section h2 { max-width: 20ch; }
+  .plate { padding: .5rem; }
+  .figure figcaption, .end { flex-wrap: wrap; gap: .5rem 1.5rem; }
+  .figure a, .end a { display: inline-flex; align-items: center; min-height: 44px; }
+}
